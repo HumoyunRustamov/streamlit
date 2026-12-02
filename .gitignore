@@ -1,0 +1,23 @@
+# Muhit o'zgaruvchilari (API kalitlar)
+.env
+
+# Python kesh fayllari
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual muhitlar
+.venv/
+venv/
+env/
+
+# Streamlit maxfiy sozlamalari
+.streamlit/secrets.toml
+
+# Eksport qilingan hisobotlar (ixtiyoriy)
+outputs/*.md
+outputs/*.txt
+outputs/*.json
+outputs/*.csv
+!outputs/.gitkeep
+
